@@ -1,0 +1,47 @@
+﻿Created By ExterroÂ® FTKÂ® Imager 8.2.0.59 
+
+Case Information: 
+Case Number: 1
+Evidence Number: 12
+Unique description: he
+Examiner:  
+Notes:  
+
+--------------------------------------------------------------
+
+Information for Z:\aalxai\class-data:
+
+Physical Evidentiary Item (Source) Information:
+  [Device Info]
+    Source Type: Logical
+  [Drive Geometry]
+    Bytes per Sector: 512
+    Sector Count: 73,672,704
+  [Physical Drive Information]
+    Removable drive: False
+    Source data size: 35973 MB
+    Sector count:    73672704
+  [Computed Hashes]
+    MD5 Hash:    d2ad023d9eb9d646ec3b4d373ff5ae23
+    SHA1 Hash:   ac77b6cf2364dd6dee2e6336da3e41fea5400a7c
+
+Verification Definitions:
+  Computed hash: The hash calculated of the source media during the creation or verify process
+  Stored verification hash: The hash calculated during image acquisition and stored inside the image
+  Report hash: The hash calculated during image acquisition and stored in the image summary report
+
+Image Information:
+  Acquisition started:   Mon Jun  8 15:11:53 2026 (2026-06-08T09:26:53Z)
+  Acquisition finished:  Mon Jun  8 15:12:52 2026 (2026-06-08T09:27:52Z)
+  Segment list:
+    Z:\aalxai\class-data.E01
+
+Image Verification Results:
+  Verification started:  Mon Jun  8 15:12:52 2026 (2026-06-08T09:27:52Z)
+  Verification finished: Mon Jun  8 15:14:21 2026 (2026-06-08T09:29:21Z)
+  MD5 - Computed hash:             d2ad023d9eb9d646ec3b4d373ff5ae23 : verified
+  MD5 - Stored verification hash:  d2ad023d9eb9d646ec3b4d373ff5ae23 : verified
+  MD5 - Report hash:               d2ad023d9eb9d646ec3b4d373ff5ae23 : verified
+  SHA1 - Computed hash:            ac77b6cf2364dd6dee2e6336da3e41fea5400a7c : verified
+  SHA1 - Stored verification hash: ac77b6cf2364dd6dee2e6336da3e41fea5400a7c : verified
+  SHA1 - Report hash:              ac77b6cf2364dd6dee2e6336da3e41fea5400a7c : verified
